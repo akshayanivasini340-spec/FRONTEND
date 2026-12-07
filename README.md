@@ -1,40 +1,44 @@
-Student Profile Webpage
+Student Profile Website
 
 About the Project
 
-This project is a simple Student Profile webpage created using HTML and CSS. It displays student information in a clean and organized layout.
+This project is a simple Student Profile Website developed using HTML, CSS, and JavaScript. It displays student information, skills, and a favourite website link through a basic web interface.
 
 Technologies Used
 
-- HTML5
-- CSS3
-
-Features
-
-- Student profile heading
-- Student photograph
-- Personal information
-- About Me section
-- Favourite website hyperlink
-- Styled profile card with rounded corners and background colour
+- HTML – Structure of the webpage
+- CSS – Styling and layout
+- JavaScript – Basic interactivity
 
 Project Structure
 
 FRONTEND/
 │
-├── index.html
-├── student.jpg
+├── student dashboard/
+│   ├── login.html
+│   └── script.js
+│
+├── student profile/
+│   ├── index.html
+│   └── student.jpg
+│
 └── README.md
+
+Features
+
+- Student profile display
+- Student image
+- Information about web development and computer programming
+- Favourite website link (Google)
+- Login page
 
 How to Run
 
-1. Clone or download this repository.
+1. Download or clone this repository.
 2. Open the project folder in VS Code.
-3. Open "index.html" in any web browser.
-4. View the Student Profile webpage.
+3. Open "index.html" using a browser.
+4. Explore the student profile webpage.
 
-Output
+Author
 
-The webpage displays a student profile containing personal details, a profile picture, an introduction and a link to Google.
-
-Created as a basic Frontend Development practical project.
+Student Project – Frontend Development
